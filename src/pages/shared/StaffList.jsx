@@ -8,6 +8,7 @@ import {
   STAFF_AVATAR,
   STAFF_NAME,
   ROLE_BADGE,
+  SUPER_ADMIN_BADGE,
   METADATA_CONTAINER,
   META_LABEL,
   ACTION_CONTAINER,
@@ -22,6 +23,7 @@ import { getAvatarSource, getFullName } from "../../utils/helpers";
 import { CLASS_GROUP_LABELS, USER_ROLE_LABELS } from "../../utils/labels";
 
 export const StaffList = ({
+  currentUser,
   staffUsers,
   deleteUser,
   onUpdateUser,
@@ -40,11 +42,15 @@ export const StaffList = ({
   };
 
   if (selectedStaff) {
+    const isOwnAccount = selectedStaff.id === currentUser.id;
+    const canEditSelectedStaff =
+      isAdmin && (!selectedStaff.isSuperAdmin || isOwnAccount);
+
     return (
       <Profile
         currentUser={selectedStaff}
         onUpdateUser={onUpdateUser}
-        isAdmin={isAdmin}
+        canEdit={canEditSelectedStaff}
         onBack={() => setSelectedStaffId(null)}
       />
     );
@@ -76,6 +82,9 @@ export const StaffList = ({
                   <span className={ROLE_BADGE}>
                     {USER_ROLE_LABELS[staff.role]}
                   </span>
+                  {staff.isSuperAdmin && (
+                    <span className={SUPER_ADMIN_BADGE}>Super admin</span>
+                  )}
                 </div>
               </div>
               <div className={METADATA_CONTAINER}>

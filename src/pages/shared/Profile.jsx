@@ -39,7 +39,7 @@ import {
   formatDate,
 } from "../../utils/labels";
 
-export const Profile = ({ currentUser, onUpdateUser, isAdmin, onBack }) => {
+export const Profile = ({ currentUser, onUpdateUser, canEdit, onBack }) => {
   const [isEditing, setIsEditing] = useState(false);
   const [formData, setFormData] = useState({});
 
@@ -94,7 +94,7 @@ export const Profile = ({ currentUser, onUpdateUser, isAdmin, onBack }) => {
               ← Retour à la liste
             </button>
           )}
-          {isAdmin && !isEditing && (
+          {canEdit && !isEditing && (
             <button onClick={startEditing} className={EDIT_BUTTON}>
               Modifier le profil ✏️
             </button>

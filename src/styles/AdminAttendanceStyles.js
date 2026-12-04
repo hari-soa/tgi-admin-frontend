@@ -1,5 +1,6 @@
 export const CONTAINER_WRAPPER = "space-y-6";
-export const HEADER_SECTION = "flex items-center justify-between";
+export const HEADER_SECTION =
+  "flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4";
 export const HEADER_TITLE = "text-2xl font-bold text-white";
 export const HEADER_SUBTITLE = "text-slate-400 text-sm";
 export const NEW_POINTAGE_BUTTON =
@@ -31,7 +32,7 @@ export const BUTTON_PRESENT =
   "bg-emerald-600/20 hover:bg-emerald-600 text-emerald-400 hover:text-white px-2 py-1 rounded text-[10px] transition-colors";
 export const BUTTON_ABSENT =
   "bg-red-600/20 hover:bg-red-600 text-red-400 hover:text-white px-2 py-1 rounded text-[10px] transition-colors";
-export const HEADER_ACTIONS = "flex items-center gap-4";
+export const HEADER_ACTIONS = "flex flex-wrap items-center gap-4";
 export const DATE_INPUT =
   "bg-slate-900 border border-slate-800 text-slate-200 text-sm rounded-lg px-3 py-2 outline-none focus:border-blue-500";
 export const EMPTY_TEXT = "text-slate-400 col-span-full text-center py-8";

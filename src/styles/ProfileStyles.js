@@ -2,7 +2,7 @@ export const CONTAINER_WRAPPER = "space-y-6 max-w-4xl mx-auto";
 export const HEADER_TITLE = "text-2xl font-bold text-white";
 export const HEADER_SUBTITLE = "text-slate-400 text-sm";
 export const CARD_BOX =
-  "bg-slate-900 border border-slate-800 rounded-2xl p-8 shadow-xl";
+  "bg-slate-900 border border-slate-800 rounded-2xl p-5 sm:p-8 shadow-xl";
 export const USER_HEADER_SECTION =
   "flex flex-col sm:flex-row items-center space-y-4 sm:space-y-0 sm:space-x-6 pb-6 border-b border-slate-800";
 export const PROFILE_IMAGE =
@@ -25,8 +25,9 @@ export const FIELD_LABEL =
 export const FIELD_VALUE = "text-white font-medium mt-1";
 export const FIELD_VALUE_CAPITALIZE = "text-white font-medium mt-1 capitalize";
 export const ADDRESS_GRID_SPAN = "sm:col-span-2";
-export const PAGE_HEADER_ROW = "flex justify-between items-center mb-6";
-export const HEADER_ACTIONS = "flex items-center gap-3";
+export const PAGE_HEADER_ROW =
+  "flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6";
+export const HEADER_ACTIONS = "flex flex-wrap items-center gap-3";
 export const BACK_BUTTON =
   "px-4 py-2 bg-slate-800 text-slate-300 rounded-lg font-semibold border border-slate-700 hover:bg-slate-700 transition";
 export const EDIT_BUTTON =
@@ -34,7 +35,7 @@ export const EDIT_BUTTON =
 export const EDIT_FORM = "space-y-6";
 export const AVATAR_WRAPPER = "relative";
 export const FILE_INPUT = "mt-2 text-xs text-slate-400";
-export const NAME_FIELDS_GRID = "grid grid-cols-2 gap-4 w-full";
+export const NAME_FIELDS_GRID = "grid grid-cols-1 sm:grid-cols-2 gap-4 w-full";
 export const EDIT_INPUT =
   "w-full bg-slate-900 border border-slate-700 p-2 rounded text-white text-sm";
 export const FORM_ACTIONS = "flex justify-end gap-3 mt-6";

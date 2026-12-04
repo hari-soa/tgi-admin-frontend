@@ -1,5 +1,5 @@
 export const TOPBAR_CONTAINER =
-  "fixed top-0 right-0 left-64 h-20 bg-slate-900 border-b border-slate-800 px-8 flex items-center justify-between z-20";
+  "hidden md:flex fixed top-0 right-0 left-64 h-20 bg-slate-900 border-b border-slate-800 px-8 items-center justify-between z-20";
 export const TITLE_CONTAINER = "flex items-center space-x-4";
 export const TITLE_TEXT = "text-lg font-bold text-white capitalize";
 export const ACTIONS_CONTAINER = "flex items-center space-x-4";

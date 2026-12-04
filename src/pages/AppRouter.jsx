@@ -59,7 +59,7 @@ const AppRouter = ({
       <Profile
         currentUser={currentUser}
         onUpdateUser={onUpdateUser}
-        isAdmin={isAdmin}
+        canEdit={isAdmin}
       />
     );
   }
@@ -79,6 +79,7 @@ const AppRouter = ({
   if (activeTab === "staff") {
     return (
       <StaffList
+        currentUser={currentUser}
         staffUsers={staffUsers}
         deleteUser={deleteUser}
         onUpdateUser={onUpdateUser}

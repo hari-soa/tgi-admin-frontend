@@ -3,7 +3,7 @@ export const HEADER_SECTION =
   "flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4";
 export const HEADER_TITLE = "text-2xl font-bold text-white";
 export const HEADER_SUBTITLE = "text-slate-400 text-sm";
-export const HEADER_ACTIONS = "flex items-center space-x-2";
+export const HEADER_ACTIONS = "flex flex-wrap items-center gap-2";
 export const FILTER_SELECT =
   "bg-slate-900 border border-slate-800 text-slate-200 text-xs px-3 py-2 rounded-xl focus:outline-none transition-all";
 export const CREATE_BUTTON =
@@ -36,7 +36,7 @@ export const SUB_SECTIONS_GRID = "grid grid-cols-1 md:grid-cols-2 gap-4";
 export const TABLE_CONTAINER =
   "bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden shadow-xl";
 export const TABLE_SCROLL = "overflow-x-auto";
-export const TABLE_ELEMENT = "w-full text-left text-xs";
+export const TABLE_ELEMENT = "w-full min-w-[640px] text-left text-xs";
 export const TABLE_HEAD =
   "bg-slate-950 text-slate-400 uppercase font-semibold border-b border-slate-800";
 export const TABLE_BODY = "divide-y divide-slate-800 text-slate-200";
@@ -63,10 +63,10 @@ export const AVATAR_WRAPPER = "relative";
 export const EDIT_AVATAR =
   "w-20 h-20 rounded-full object-cover border border-slate-700";
 export const FILE_INPUT = "mt-2 text-xs text-slate-400";
-export const NAME_FIELDS_GRID = "grid grid-cols-2 gap-4 w-full";
+export const NAME_FIELDS_GRID = "grid grid-cols-1 sm:grid-cols-2 gap-4 w-full";
 export const EDIT_INPUT =
   "w-full bg-slate-900 border border-slate-700 p-2 rounded text-white text-sm";
-export const FULL_WIDTH_FIELD = "col-span-2";
+export const FULL_WIDTH_FIELD = "sm:col-span-2";
 export const FORM_ACTIONS = "flex justify-end gap-3 mt-6";
 export const CANCEL_BUTTON =
   "px-4 py-2 bg-slate-800 text-slate-300 rounded hover:bg-slate-700 text-sm";
