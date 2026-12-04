@@ -2,7 +2,7 @@ export const CONTAINER_WRAPPER =
   "min-h-screen bg-slate-950 flex flex-col justify-between text-slate-100 font-sans";
 export const CONTENT_WRAPPER = "flex-1 flex items-center justify-center p-4";
 export const CARD_BOX =
-  "max-w-md w-full bg-slate-900 border border-slate-800 rounded-2xl shadow-2xl p-8 space-y-6";
+  "max-w-md w-full bg-slate-900 border border-slate-800 rounded-2xl shadow-2xl p-6 sm:p-8 space-y-6";
 export const HEADER_CONTAINER =
   "flex items-center space-x-4 mb-2 w-full text-left";
 export const LOGO_IMAGE = "w-16 h-16 object-cover rounded-xl flex-shrink-0";

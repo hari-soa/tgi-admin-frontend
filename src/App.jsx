@@ -1,6 +1,7 @@
 import { useState, useEffect, useCallback } from "react";
 import Sidebar from "./components/layout/Sidebar";
 import Topbar from "./components/layout/Topbar";
+import MobileNavbar from "./components/layout/MobileNavbar";
 import AppRouter from "./pages/AppRouter";
 import Toast from "./components/common/Toast";
 import Login from "./components/auth/Login";
@@ -241,6 +242,11 @@ const App = () => {
       showToast(`Erreur : ${error.message}`);
       return false;
     }
+  };
+
+  const handleNavigate = (tab) => {
+    setActiveTab(tab);
+    setTargetStudentId(null);
   };
 
   const handleLogout = () => {
@@ -545,8 +551,14 @@ const App = () => {
       <Sidebar
         currentUser={currentUser}
         activeTab={activeTab}
-        setActiveTab={setActiveTab}
-        setTargetStudent={setTargetStudent}
+        onNavigate={handleNavigate}
+        handleLogout={handleLogout}
+      />
+
+      <MobileNavbar
+        currentUser={currentUser}
+        activeTab={activeTab}
+        onNavigate={handleNavigate}
         handleLogout={handleLogout}
       />
 

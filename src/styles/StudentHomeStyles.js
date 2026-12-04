@@ -1,16 +1,16 @@
 export const CONTAINER_WRAPPER = "space-y-8";
 export const BANNER_CONTAINER =
-  "bg-gradient-to-r from-blue-900/50 via-slate-900 to-slate-900 border border-slate-800 rounded-2xl p-8 relative overflow-hidden";
+  "bg-gradient-to-r from-blue-900/50 via-slate-900 to-slate-900 border border-slate-800 rounded-2xl p-5 sm:p-8 relative overflow-hidden";
 export const BANNER_TAG =
   "text-xs font-bold text-blue-400 uppercase tracking-widest";
-export const BANNER_TITLE = "text-3xl font-extrabold text-white mt-1";
+export const BANNER_TITLE = "text-2xl sm:text-3xl font-extrabold text-white mt-1";
 export const BANNER_DESCRIPTION = "text-slate-400 text-sm mt-2 max-w-2xl";
 export const SECTION_BOX =
   "bg-slate-900 border border-slate-800 rounded-2xl p-6";
 export const SECTION_TITLE = "text-lg font-bold text-white mb-2";
 export const SUBSECTION_TITLE = "text-lg font-bold text-white mb-4";
 export const NEWS_CARD =
-  "bg-blue-950/30 border border-blue-800/40 p-4 rounded-xl flex items-center justify-between";
+  "bg-blue-950/30 border border-blue-800/40 p-4 rounded-xl flex flex-col sm:flex-row sm:items-center justify-between gap-3";
 export const NEWS_BADGE =
   "bg-emerald-500/10 text-emerald-400 text-[10px] font-bold px-2 py-0.5 rounded uppercase";
 export const NEWS_TITLE = "font-bold text-white text-base mt-1";

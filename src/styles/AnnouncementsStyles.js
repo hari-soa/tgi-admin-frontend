@@ -1,5 +1,6 @@
 export const CONTAINER_WRAPPER = "space-y-6";
-export const HEADER_SECTION = "flex items-center justify-between";
+export const HEADER_SECTION =
+  "flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4";
 export const HEADER_TITLE = "text-2xl font-bold text-white";
 export const HEADER_SUBTITLE = "text-slate-400 text-sm";
 export const BROADCAST_BUTTON =

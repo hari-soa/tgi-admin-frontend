@@ -1,9 +1,9 @@
 export const CONTAINER_WRAPPER = "space-y-8";
 export const BANNER_CONTAINER =
-  "bg-gradient-to-r from-blue-900/50 via-slate-900 to-slate-900 border border-slate-800 rounded-2xl p-8";
+  "bg-gradient-to-r from-blue-900/50 via-slate-900 to-slate-900 border border-slate-800 rounded-2xl p-5 sm:p-8";
 export const BANNER_TAG =
   "text-xs font-bold text-blue-400 uppercase tracking-widest";
-export const BANNER_TITLE = "text-3xl font-extrabold text-white mt-1";
+export const BANNER_TITLE = "text-2xl sm:text-3xl font-extrabold text-white mt-1";
 export const BANNER_MOTTO = "text-slate-400 text-sm mt-2 max-w-2xl";
 export const ACTIONS_CONTAINER = "flex flex-wrap gap-4 mt-6";
 export const PRIMARY_ACTION_BUTTON =
@@ -25,7 +25,7 @@ export const SECTION_TITLE = "text-lg font-bold text-white mb-4";
 export const PENDING_LIST_CONTAINER = "space-y-4";
 export const EMPTY_TEXT = "text-xs text-slate-500 italic";
 export const PENDING_ITEM_CARD =
-  "bg-slate-950 border border-slate-800 p-5 rounded-xl flex items-center justify-between";
+  "bg-slate-950 border border-slate-800 p-5 rounded-xl flex flex-col sm:flex-row sm:items-center justify-between gap-4";
 export const ITEM_HEADER = "flex items-center space-x-2";
 export const ITEM_TITLE = "font-bold text-white text-base";
 export const BADGE_VALIDATION =

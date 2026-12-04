@@ -11,6 +11,8 @@ export const STAFF_AVATAR =
 export const STAFF_NAME = "font-bold text-white text-base";
 export const ROLE_BADGE =
   "inline-block px-2.5 py-0.5 rounded bg-blue-500/10 text-blue-400 text-[10px] font-bold uppercase tracking-wider mt-1";
+export const SUPER_ADMIN_BADGE =
+  "inline-block ml-1.5 px-2.5 py-0.5 rounded bg-amber-500/10 text-amber-400 text-[10px] font-bold uppercase tracking-wider mt-1";
 export const METADATA_CONTAINER = "space-y-2 text-xs text-slate-300";
 export const META_LABEL = "text-slate-500";
 export const ACTION_CONTAINER = "mt-4 pt-3 border-t border-slate-800";

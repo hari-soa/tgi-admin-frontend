@@ -1,5 +1,5 @@
 export const SIDEBAR_CONTAINER =
-  "fixed inset-y-0 left-0 w-64 bg-slate-900 border-r border-slate-800 flex flex-col z-30 select-none";
+  "hidden md:flex fixed inset-y-0 left-0 w-64 bg-slate-900 border-r border-slate-800 flex-col z-30 select-none";
 export const HEADER_CONTAINER =
   "p-4 border-b border-slate-800 flex items-center space-x-3 shrink-0";
 export const LOGO_IMAGE = "w-12 h-12 object-cover rounded-xl shrink-0";
