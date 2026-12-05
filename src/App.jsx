@@ -59,11 +59,16 @@ import {
   markAbsence,
 } from "./services/attendanceService";
 import {
+  getResultExports,
+  archiveClassAcademicYear,
+} from "./services/resultExportService";
+import {
   getStudentHistory,
   getStudentRemarks,
   createHistoryRecord,
   createRemark,
 } from "./services/disciplinaryService";
+import { downloadPdf } from "./utils/pdfFiles";
 import {
   getTodayIsoDate,
   getDayOfWeek,
@@ -133,6 +138,11 @@ const App = () => {
     enabled: isLoggedIn && isStaff,
   });
 
+  const resultExportsResource = useLiveResource(getResultExports, {
+    initialValue: [],
+    enabled: isLoggedIn && isAdmin,
+  });
+
   const users = usersResource.data;
   const staffUsers = staffResource.data;
   const targetStudent =
@@ -174,6 +184,7 @@ const App = () => {
     subjectsResource,
     announcementsResource,
     gradeSessionsResource,
+    resultExportsResource,
     attendanceResource,
     studentRecordsResource,
   ];
@@ -189,6 +200,7 @@ const App = () => {
   const announcements = announcementsResource.data;
   const subjects = subjectsResource.data;
   const gradeSessions = gradeSessionsResource.data;
+  const resultExports = resultExportsResource.data;
   const attendanceCards = attendanceResource.data;
   const historyRecords = studentRecordsResource.data.history;
   const remarks = studentRecordsResource.data.remarks;
@@ -425,9 +437,15 @@ const App = () => {
 
   const handleExportReportCard = async (resultId) => {
     await runAction(async () => {
-      window.open(await exportResultPdf(resultId), "_blank", "noopener");
+      const { fileName, pdfBase64 } = await exportResultPdf(resultId);
+      downloadPdf(fileName, pdfBase64);
     });
   };
+
+  const handleArchiveAcademicYear = (classGroup) =>
+    runAction(async () => {
+      await archiveClassAcademicYear(classGroup);
+    }, "Année scolaire clôturée : les exportations de la classe repartent à zéro");
 
   const handleSubmitSlot = async (event) => {
     event.preventDefault();
@@ -588,6 +606,7 @@ const App = () => {
                   subjects={subjects}
                   annualResults={annualResults}
                   gradeSessions={gradeSessions}
+                  resultExports={resultExports}
                   historyRecords={historyRecords}
                   remarks={remarks}
                   attendanceCards={attendanceCards}
@@ -603,6 +622,7 @@ const App = () => {
                   setFormState={setFormState}
                   onValidateSession={handleValidateSession}
             onReviseSession={handleReviseSession}
+                  onArchiveAcademicYear={handleArchiveAcademicYear}
                   onSaveDraft={handleSaveDraft}
                   onSubmitSession={handleSubmitSession}
                   onExportReportCard={handleExportReportCard}

@@ -22,6 +22,7 @@ const AppRouter = ({
   subjects,
   annualResults,
   gradeSessions,
+  resultExports,
   historyRecords,
   remarks,
   attendanceCards,
@@ -37,6 +38,7 @@ const AppRouter = ({
   setFormState,
   onValidateSession,
   onReviseSession,
+  onArchiveAcademicYear,
   onSaveDraft,
   onSubmitSession,
   onExportReportCard,
@@ -155,12 +157,14 @@ const AppRouter = ({
           users={users}
           subjects={subjects}
           gradeSessions={gradeSessions}
+          resultExports={resultExports}
           announcements={announcements}
           setActiveModal={setActiveModal}
           setFormState={setFormState}
           onDeleteSubject={onDeleteSubject}
           onValidateSession={onValidateSession}
           onReviseSession={onReviseSession}
+          onArchiveAcademicYear={onArchiveAcademicYear}
         />
       );
     }

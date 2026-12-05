@@ -9,8 +9,6 @@ const HTTP_METHODS = ["get", "post", "put", "patch", "delete"];
 export const CONNECTION_ERROR_MESSAGE =
   "Pas de connexion, veuillez réessayer";
 
-export const API_ORIGIN = new URL(API_URL, window.location.origin).origin;
-
 export class ConnectionError extends Error {
   constructor() {
     super(CONNECTION_ERROR_MESSAGE);
