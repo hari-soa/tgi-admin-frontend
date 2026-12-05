@@ -1,4 +1,4 @@
-import { API_ORIGIN, callOperation } from "./api";
+import { callOperation } from "./api";
 
 export const getGradeSessions = async () => {
   const data = await callOperation("listGradeSessions");
@@ -50,9 +50,7 @@ export const getStudentResults = async (studentId) => {
   return data.results;
 };
 
-export const exportResultPdf = async (resultId) => {
-  const data = await callOperation("exportResultPdf", {
+export const exportResultPdf = (resultId) =>
+  callOperation("exportResultPdf", {
     pathParams: { id: resultId },
   });
-  return `${API_ORIGIN}${data.pdfUrl}`;
-};

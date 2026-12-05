@@ -1,4 +1,5 @@
 import { useState } from "react";
+import ResultExportSection from "../../components/common/ResultExportSection";
 import GradeSessionEditor, {
   GRADE_EDITOR_MODES,
 } from "../../components/common/GradeSessionEditor";
@@ -61,12 +62,14 @@ export const AdminDashboard = ({
   users,
   subjects,
   gradeSessions,
+  resultExports,
   announcements,
   setActiveModal,
   setFormState,
   onDeleteSubject,
   onValidateSession,
   onReviseSession,
+  onArchiveAcademicYear,
 }) => {
   const [selectedClassView, setSelectedClassView] = useState(null);
   const [editedSessionId, setEditedSessionId] = useState(null);
@@ -358,6 +361,11 @@ export const AdminDashboard = ({
           )}
         </div>
       </div>
+
+      <ResultExportSection
+        classOverviews={resultExports}
+        onArchiveAcademicYear={onArchiveAcademicYear}
+      />
     </div>
   );
 };

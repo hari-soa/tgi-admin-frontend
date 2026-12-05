@@ -87,7 +87,7 @@ export const StudentGrades = ({
               onClick={() => onExportReportCard(currentReportCard.id)}
               className={EXPORT_BUTTON}
             >
-              Télécharger le Bulletin (PDF)
+              Télécharger le relevé de notes (PDF)
             </button>
           )}
         </div>
