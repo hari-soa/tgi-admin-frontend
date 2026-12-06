@@ -1,4 +1,6 @@
 import axios from "axios";
+import { DEMO_TOKEN } from "../demo/demoConfig";
+import { runDemoOperation } from "../demo/demoOperations";
 
 const API_URL = import.meta.env.VITE_API_URL;
 const TOKEN_STORAGE_KEY = "token";
@@ -17,6 +19,8 @@ export class ConnectionError extends Error {
 }
 
 const getAuthToken = () => localStorage.getItem(TOKEN_STORAGE_KEY);
+
+const isDemoSession = () => getAuthToken() === DEMO_TOKEN;
 
 export const setAuthToken = (token) => {
   if (token) {
@@ -99,6 +103,10 @@ export const callOperation = async (
   operationId,
   { pathParams = {}, query, body } = {},
 ) => {
+  if (isDemoSession()) {
+    return runDemoOperation(operationId, { pathParams, query });
+  }
+
   const operations = await loadOperations();
   const operation = operations[operationId];
 

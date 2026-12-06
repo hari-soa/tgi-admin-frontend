@@ -11,6 +11,17 @@ React 18, Vite, Tailwind CSS and axios. It works with the TGI Admin backend.
 | Secretary | grade sessions entry (draft and submit), announcements, own profile                                                                                                                                                          |
 | Student   | home, grades and report cards (PDF export), discipline history, announcements, own profile                                                                                                                                   |
 
+## Demo account
+
+A read-only demo account lets anyone browse the whole admin interface without touching real data.
+
+| Login            | Password   |
+| ---------------- | ---------- |
+| `demo@gmail.com` | `demopass` |
+
+- The demo account behaves like an admin for navigation only: every create, update, delete, validation, export archive or any other write action is refused with a message.
+- All the data shown (students, staff, subjects, grade sessions, announcements, attendance, report cards, PDF previews) is fictional and static. It lives in `src/demo` and is served by the API client without any request to the backend, so the real data can never be reached from this account.
+
 ## Requirements
 
 - Node.js 20 or later
@@ -85,6 +96,7 @@ src/
     secretary/            grade sessions, dashboard
     student/              home, grades, history
     shared/               profile, staff list, announcements
+  demo/                   fictional static data and read-only operations of the demo account
   services/               axios client and one file per API domain
   styles/                 Tailwind class constants, one file per screen
   utils/                  helpers, labels, useLiveResource
