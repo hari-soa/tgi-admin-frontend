@@ -115,7 +115,3 @@ src/
 - Framework preset: Vite, build command `npm run build`, output directory `dist`.
 - Set `VITE_API_URL` to the public API URL (with `/api/v1`).
 - The backend must allow the frontend origin (CORS is open by default).
-
-## License
-
-© 2026 TGI - Technologie Générale Industriel. All rights reserved.
